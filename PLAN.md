@@ -20,3 +20,11 @@ Plusieurs etapes dans l'entrainement :
 - Update des poids: on update les poids et biais selon le resultat de l'etape precedente
 
 Pour faire tout ça on doit deja definir des poids et biais pour chaque partie, aleéatoires 
+
+On va avoir un tableau numpy de base qui sera lignes = nombres d'entrées pour ce batch, colonnes = nbe colonnes utilisees du dataset.
+ON va definir 2 listes : poids et biais.
+Si on a 1 layer interne, ca veut dire 2 entrée dans poids : entre entrée et layer interne, et layer interne et sortie
+Pour les biais : 1 pour la layer interne, 1 pour la sortie
+dans la layer interne on aura un certain nombre de neurones, chacun avec un biais. A voir conmbien on en met.
+
+
